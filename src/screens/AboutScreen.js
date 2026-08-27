@@ -8,7 +8,7 @@ export default function AboutScreen() {
       <Ionicons name="information-circle-outline" size={48} color="#DC0A2D" />
       <Text style={styles.title}>About this App</Text>
       <Text style={styles.body}>
-        This Pokedex app was built with React Native and Expo By Mawulorm. 
+        This Pokedex app was built with React Native and Expo By PROSPER. 
         It fetches live Pokemon data from PokeAPI
         (pokeapi.co) and demonstrates reusable components, props, state,
         navigation, and error handling. The app is designed to be responsive and
