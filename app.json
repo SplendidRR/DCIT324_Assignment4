@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Pokedex App",
+    "slug": "pokedex-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#DC0A2D"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#DC0A2D"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
